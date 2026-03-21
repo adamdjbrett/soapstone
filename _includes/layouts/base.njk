@@ -80,6 +80,7 @@
   </head>
 
   <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header>
       {% if site.title %}
         <h1 style="margin-bottom: 0;">{{ site.title }}</h1>
@@ -88,7 +89,7 @@
         <small style="margin-top: 0;">{{ site.description | safe }}</small>
       {% endif %}
 
-      <nav>
+      <nav aria-label="Primary navigation">
         <ul>
           <li><a href="/">home</a></li>
           {% for navItem in site.headerPaths %}
@@ -99,13 +100,13 @@
     </header>
     <hr>
 
-    <main>
+    <main id="main-content" tabindex="-1">
       {{ content | safe }}
     </main>
 
     <hr>
     <footer>
-      <nav style="text-align: center;">
+      <nav aria-label="Footer navigation" style="text-align: center;">
         <a href="/">home</a>
         {% if site.githubLink %}
           | <a href="{{ site.githubLink }}">github</a>
