@@ -1,0 +1,22 @@
+{
+  "title": "Soapstone",
+  "description": "A bare bones dark theme with some color tweakability.",
+  "language": "en",
+  "author": "Matt Radford",
+  "url": "https://example.com",
+  "icon": "/11ty.svg",
+  "themeColor": "#1a1c20",
+  "ogImage": "",
+  "gaCode": "",
+  "generateRss": true,
+  "headerPaths": [
+    { "text": "blog", "link": "/blog/" },
+    { "text": "categories", "link": "/categories/" },
+    { "text": "about", "link": "/about/" }
+  ],
+  "githubLink": "https://github.com/MattyRad/soapstone",
+  "aboutLink": "/about/",
+  "gravatarImgSrc": "",
+  "gravatarHref": "",
+  "styles": ["/main.css"]
+}

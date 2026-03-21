@@ -1,0 +1,11 @@
+---
+layout: layouts/base.njk
+title: Categories
+permalink: /categories/
+---
+<h1>Categories</h1>
+<ul>
+  {% for tag in collections.tagList %}
+    <li><a href="/categories/{{ tag | slugify }}/">{{ tag | capitalize }}</a></li>
+  {% endfor %}
+</ul>

@@ -1,25 +1,41 @@
-# Soapstone
+# Soapstone Eleventy Port
 
-A divless dark theme for zola. [See it in action](https://mattyrad.github.io/soapstone/).
+Eleventy `3.1.5` port of the original Soapstone theme.
 
-![sample](/screenshot.png)
+## Credit
 
-See [installation](https://www.getzola.org/documentation/themes/installing-and-using-themes/) for installation directions.
+- Original theme: `MattyRad/soapstone`
+- This repository is an Eleventy/Nunjucks port.
 
-## Extra config
+## Stack
 
-The following config is optional, but can add a few niceties.
+- Eleventy `3.1.5`
+- Nunjucks templates
+- Luxon date filters
+- Pagefind search indexing
 
-```toml
-[extra]
-list_header = "Hello World" # title of the main page
-favicon_href = "http://example.com" # link to favicon
-gravatar_img_src = "https://0.gravatar.com/avatar/abc123?s=60" # adds gravatar image in footer
-gravatar_href = "https://example.com" # link for gravatar image
-github_link = "https://github.com/JohnDoe" # adds a github link in footer
-about_link = "https://example.com" # adds an about link in footer
-signature_img_src = "/example.png" # adds an image to bottom of article
-signature_text = "Signing off!" # adds signature text to bottom of articles
-ga_code = "UA-1234" # adds google analytics code
-theme_color = "#000" # for meta browser theme only
+## Global Data
+
+- `_data/metadata.json`
+
+## Commands
+
+```bash
+npm install
+npm run start
+npm run build
 ```
+
+## Routes
+
+- `/`
+- `/blog/`
+- `/tags/` and `/tags/:tag/`
+- `/feed/feed.xml`
+- `/sitemap.xml`
+- `/robots.txt`
+- `/humans.txt`
+
+## License
+
+See [LICENSE](LICENSE).

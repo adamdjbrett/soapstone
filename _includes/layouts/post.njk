@@ -1,0 +1,40 @@
+---
+layout: layouts/base.njk
+---
+{% set updatedDate = updated_date or updatedDate %}
+<article>
+  <header>
+    <h1 style="margin-bottom: 0;">{{ title }}</h1>
+
+    <p style="margin-top: 0;">
+      {% if updatedDate %}
+        Published on
+      {% endif %}
+      {% if date %}
+        <time datetime="{{ date | isoDate }}">{{ date | readableDate("LLLL dd, yyyy") }}</time>
+      {% endif %}
+    </p>
+
+    {% if updatedDate %}
+      <p>
+        Updated on
+        <time datetime="{{ updatedDate | isoDate }}">{{ updatedDate | readableDate("LLLL dd, yyyy") }}</time>
+      </p>
+    {% endif %}
+  </header>
+
+  {{ content | safe }}
+
+  {% if site.signatureImgSrc or site.signatureText %}
+    <aside>
+      <figure>
+        {% if site.signatureImgSrc %}
+          <img src="{{ site.signatureImgSrc }}" alt="{{ site.signatureText or '' }}" loading="lazy">
+          {% if site.signatureText %}
+            <figcaption>{{ site.signatureText }}</figcaption>
+          {% endif %}
+        {% endif %}
+      </figure>
+    </aside>
+  {% endif %}
+</article>
