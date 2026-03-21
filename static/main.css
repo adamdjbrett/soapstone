@@ -265,9 +265,9 @@ button:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-  outline: 3px solid #111;
+  outline: 3px solid #fff;
   outline-offset: 3px;
-  border-radius: 3px;
+  border-radius: 0;
 }
 
 .skip-link {
@@ -286,9 +286,10 @@ textarea:focus-visible {
   width: auto;
   height: auto;
   padding: 0.5rem 0.75rem;
-  background: #111;
-  color: #fff;
-  border-radius: 4px;
+  background: #fff;
+  color: #000;
+  border: 1px solid #000;
+  border-radius: 0;
   z-index: 1000;
 }
 
