@@ -15,7 +15,7 @@ export default function(eleventyConfig) {
 
   const getPostItems = (collectionApi) =>
     collectionApi
-      .getFilteredByGlob("content/posts/*.{md,njk,html}")
+      .getFilteredByGlob("src/posts/*.{md,njk,html}")
       .filter((item) => item.data.draft !== true)
       .sort((a, b) => b.date - a.date);
 
@@ -69,6 +69,6 @@ export default function(eleventyConfig) {
     htmlTemplateEngine: "njk",
     dataTemplateEngine: "njk",
     templateFormats: ["md", "njk", "html"],
-    dir: { input: "content", includes: "../_includes", data: "../_data", output: "_site" }
+    dir: { input: "src", output: "_site" }
   };
 }
